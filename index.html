@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Budget Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Budget Tracker</h1>
+
+    <div class="summary">
+      <p>Total Income: <span id="total-income">₹0</span></p>
+      <p>Total Expense: <span id="total-expense">₹0</span></p>
+      <p>Balance: <span id="balance">₹0</span></p>
+    </div>
+
+    <form id="transaction-form">
+      <input type="number" id="amount" placeholder="Enter amount" required>
+
+      <select id="type" required>
+        <option value="">Select type</option>
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+
+      <button type="submit">Add</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
